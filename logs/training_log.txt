@@ -1,0 +1,7 @@
+=== CAR EVALUATION TRAINING LOG ===
+
+Decision Tree: Accuracy=94.80%, Time=0.0s
+Random Forest: Accuracy=95.66%, Time=0.3s
+XGBoost: Accuracy=96.53%, Time=0.4s
+Gradient Boosting: Accuracy=97.69%, Time=1.1s
+KNN: Accuracy=82.08%, Time=0.0s
