@@ -8,8 +8,8 @@
 
 | Field | Details |
 |---|---|
-| **Intern ID** | CITS1939 |
-| **Full Name** | Arpit Tiwari |
+| **Intern ID** | CITS4621 |
+| **Full Name** | Trushant Chilvery |
 | **No. of Weeks** | 4 Weeks |
 | **Project Name** | Car Evaluation System |
 | **Project Scope** | Build and compare multiple ML classifiers to evaluate cars based on buying price, maintenance, safety, and other features |
@@ -38,7 +38,7 @@
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/arpittiwari2005-prog/internship-project2.git
+git clone https://github.com/TrushantC28/internship-project2.git
 cd internship-project2
 ```
 
@@ -146,6 +146,6 @@ This project builds a complete ML classification pipeline for car evaluation:
 
 ## 👤 Author
 
-**Arpit Tiwari**
-Intern — CODTECH
-GitHub: [@arpittiwari2005-prog](https://github.com/arpittiwari2005-prog)
+**Trushant Chilvery**
+Intern — CODTECH  
+GitHub: [@TrushantC28](https://github.com/TrushantC28)
